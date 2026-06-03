@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>交管登录后接口请求</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>交管会话请求工具</h1>
+    <p class="desc">先人工登录，再复用当前登录会话发起接口请求。</p>
+
+    <section class="endpoint-card">
+      <div class="endpoint-label">当前调用接口</div>
+      <div class="endpoint-url">POST https://gab.122.gov.cn/user/m/userinfo/vehs</div>
+    </section>
+
+    <section class="panel">
+      <label>
+        page
+        <input id="page" type="number" min="1" value="1" />
+      </label>
+
+      <label>
+        size
+        <input id="size" type="number" min="1" value="5" />
+      </label>
+
+      <label>
+        hpzl
+        <input id="hpzl" type="text" value="52" />
+      </label>
+
+      <button id="runBtn">启动登录并请求</button>
+    </section>
+
+    <section class="panel">
+      <h2>结果</h2>
+      <pre id="result">等待执行...</pre>
+    </section>
+  </main>
+
+  <script src="./renderer.js"></script>
+</body>
+</html>
